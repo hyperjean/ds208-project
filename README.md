@@ -1,4 +1,4 @@
-# 🛒 Clockwork Checkout
+# Clockwork Checkout
 
 **Does anything (category, season, channel, payment or discount) actually change how much our customers spend?**
 
@@ -8,27 +8,7 @@ Data: 12,575 retail transactions, 1 Jan 2022 to 18 Jan 2025 (`data/retail_store_
 
 ## Repository layout
 
-```
-clockwork-checkout/
-├── README.md
-├── requirements.txt          pinned versions (Python 3.13)
-├── pytest.ini
-├── data/
-│   └── retail_store_sales.csv        raw file, never modified
-├── src/
-│   ├── load.py               Stage 1  read the raw CSV
-│   ├── clean.py              Stage 2  regex, types, imputation, merge, drops (+ report)
-│   ├── analyse.py            Stage 3  summaries, CIs, ANOVA / Kruskal, effect sizes, season test
-│   └── plots.py              Stage 4  matplotlib / seaborn figures
-├── notebooks/
-│   └── clockwork_checkout.ipynb      the story: runs top to bottom, outputs included
-├── tests/
-│   ├── test_clean.py
-│   ├── test_analyse.py
-│   └── test_notebook.py              executes the notebook end to end
-└── talk/
-    └── talk_notes.md         one-message talk, with speaker notes
-```
+
 
 The notebook only *tells* the story; every function lives in `src/` and is tested.
 
